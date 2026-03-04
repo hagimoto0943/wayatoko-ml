@@ -8,3 +8,13 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Environment
+.env
+
+# Models (大きいバイナリは git で管理しない)
+models/*.pkl
+
+# Data
+data/static/*.csv
+*.csv
